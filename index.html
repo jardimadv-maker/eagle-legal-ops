@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legal Ops: o que é, mandala do CLOC e AB2L | Eagle Legal Ops</title>
+<meta name="description" content="O que é Legal Ops, a mandala do CLOC (Core 12), como a ideia chegou ao Brasil e por onde começar no escritório pequeno, a partir da dor.">
+<meta name="author" content="Daniel Fleischer Jardim">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#20262B">
+<link rel="canonical" href="https://eaglelegalops.com.br/">
+<link rel="author" href="https://orcid.org/0009-0004-8222-5306">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='9' fill='%2320262B'/%3E%3Cpath d='M22 17C13 14 6 20 6 34C10 28 16 27 25 29Z' fill='%23E8B21A'/%3E%3Cpath d='M22 17L31 8L43 16L42 42L28 42L25 29Z' fill='%23DFE6E9'/%3E%3Ccircle cx='30' cy='20' r='4.5' fill='%23FF2418'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eagle Legal Ops">
+<meta property="og:title" content="Legal Operations? Ops!">
+<meta property="og:description" content="O que é Legal Ops, a mandala do CLOC, o início no Brasil e a AB2L, em linguagem clara.">
+<meta property="og:url" content="https://eaglelegalops.com.br/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://eaglelegalops.com.br/eagle-legal-ops.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Águia robô de olho vermelho ao lado da frase Legal Operations? Ops!">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light;--papel:#F4F5F3;--grafite:#20262B;--texto-2:#56616A;--fio:#D5DAD9;--garra:#E8B21A;--claro:#F4F5F3;--claro-2:#B9C2C7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--grafite);font:400 1.0625rem/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif}
+.w{max-width:1120px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+h1,h2,h3{text-wrap:balance;letter-spacing:-.02em;line-height:1.12}
+h2{font-size:clamp(1.75rem,3.6vw,2.25rem)}
+a{color:inherit;text-decoration-color:var(--garra);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{text-decoration-thickness:4px}
+a:focus-visible{outline:3px solid var(--garra);outline-offset:4px;border-radius:2px}
+main p,.abre p,footer p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3}
+.pular{position:absolute;left:-9999px}
+.pular:focus{left:16px;top:12px;background:var(--garra);color:var(--grafite);padding:8px 14px;z-index:2}
+.dupla{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(32px,6vw,80px)}
+.dupla p+p{margin-top:1em}
+section{padding-block:clamp(52px,8vw,96px)}
+
+.topo{background:var(--grafite);color:var(--claro)}
+.barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 32px;padding-block:22px}
+.marca{font-weight:700;font-size:1.1875rem;letter-spacing:-.01em;text-decoration:none}
+.barra ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:2px 24px;font-size:.9375rem}
+.barra ul a{display:inline-block;padding:6px 0;text-decoration-color:transparent}
+.barra ul a:hover{text-decoration-color:var(--garra);text-decoration-thickness:2px}
+.abre{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.abre>div{padding-block:clamp(32px,6vw,76px);align-self:center}
+h1{font-size:clamp(3.25rem,6.7vw,5.25rem);line-height:.96;letter-spacing:-.045em;text-wrap:wrap}
+h1.h2{font-size:clamp(1.75rem,3.6vw,2.25rem);line-height:1.12;letter-spacing:-.02em;white-space:normal}
+h1 b{display:block;color:var(--garra)}
+.abre p{margin-top:22px;font-size:1.1875rem;line-height:1.55;color:var(--claro-2)}
+.abre p+p{margin-top:14px}
+.idas{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+.bt{display:inline-block;background:var(--garra);color:var(--grafite);font-weight:700;padding:13px 22px;border-radius:4px;text-decoration:none}
+.bt:hover{background:#F6C637}
+.aguia{display:block;width:100%;height:auto}
+
+.def{font-size:1.3125rem;line-height:1.5}
+.dupla .autor{font-size:.9375rem;color:var(--texto-2);text-align:left;margin-top:.8em}
+
+.roda{background:#fff;border-block:1px solid var(--fio)}
+.roda .dupla:not(.cab){grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px clamp(28px,4.5vw,60px);align-items:center;margin-top:clamp(28px,4vw,48px)}
+.cab .intro{margin-top:.45em}
+.mandala{display:block;width:100%;max-width:540px;margin:0 auto}
+.mandala path{stroke:#fff;stroke-width:3}
+.mandala .ic{fill:none;stroke:var(--grafite);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.mandala text{font:700 14px "Helvetica Neue",Helvetica,Arial,sans-serif;text-anchor:middle;fill:#fff}
+.mandala .nome{font-size:13px}
+.mandala .num{font-size:19px}
+.mandala .hub{font-size:38px;letter-spacing:-.03em}
+.frentes{padding:0;list-style:none;counter-reset:f;display:grid;gap:11px}
+.frentes li{counter-increment:f;display:block;position:relative;padding-left:46px;line-height:1.5}
+.frentes b{display:block}
+.frentes li::before{content:counter(f);position:absolute;left:0;top:0;width:32px;height:26px;border-radius:3px;background:var(--c);color:#fff;font-weight:700;font-size:.875rem;line-height:26px;text-align:center}
+.frentes a{white-space:nowrap}
+.nota{color:var(--texto-2);font-size:.9375rem;margin-top:26px}
+
+.linha{list-style:none;padding:0;margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px}
+.linha li{border-top:3px solid var(--grafite);padding-top:16px;font-size:1rem;line-height:1.5}
+.linha b{display:block;font-size:1.75rem;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
+.linha .br{border-color:var(--garra)}
+.linha a{font-size:.9375rem;color:var(--texto-2);display:inline-block;margin-top:8px}
+.ab{padding-top:0}
+
+.faixa{background:var(--garra)}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,44px) clamp(32px,6vw,80px);margin-top:clamp(24px,3.5vw,40px)}
+.duas h3{font-size:clamp(1.25rem,2.2vw,1.5rem);line-height:1.25}
+.duas p{margin-top:12px}
+.pq{background:#fff}
+.dores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,44px) clamp(32px,6vw,80px);margin-top:clamp(28px,4vw,48px)}
+.dores article{border-top:3px solid var(--grafite);padding-top:18px}
+.dores h3{font-size:clamp(1.25rem,2.2vw,1.5rem);line-height:1.25}
+.dores p{margin-top:10px}
+.dores .fr{font-size:.9375rem;color:var(--texto-2);display:flex;align-items:center;gap:10px;margin-top:14px}
+.fr span{min-width:32px;height:26px;border-radius:3px;background:var(--c);color:#fff;font-weight:700;font-size:.875rem;line-height:26px;text-align:center}
+.fecho{margin-top:clamp(32px,4.5vw,56px);border-top:3px solid var(--grafite);padding-top:22px}
+.fecho h3{font-size:clamp(1.25rem,2.2vw,1.5rem);line-height:1.25}
+
+.escuro{background:var(--grafite);color:var(--claro)}
+.escuro .intro{color:var(--claro-2)}
+.q{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px clamp(32px,6vw,80px);padding-block:clamp(26px,4vw,40px);border-top:1px solid #48535B}
+.q:first-of-type{margin-top:clamp(28px,4vw,44px)}
+.q:last-child{padding-bottom:0}
+.q h3{font-size:clamp(1.25rem,2.2vw,1.5625rem);line-height:1.2}
+.q ul{list-style:none;padding:0;display:grid;gap:22px}
+.q li a{font-weight:700;line-height:1.4}
+.q li p{margin-top:4px;color:var(--claro-2)}
+
+.news{background:#fff}
+.nots{list-style:none;padding:0;margin-top:clamp(28px,4vw,48px)}
+.nots>li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:10px clamp(32px,6vw,80px);border-top:1px solid var(--fio);padding-block:clamp(22px,3vw,32px)}
+.nots .qd{color:var(--texto-2);font-size:.9375rem}
+.nots .qd b{display:block;color:var(--grafite);font-size:1.0625rem}
+.nots h3{font-size:clamp(1.1875rem,2vw,1.375rem);line-height:1.25}
+.nots h3+p{margin-top:8px}
+.nots .pr{margin-top:10px;padding-left:14px;border-left:3px solid var(--garra)}
+.nots .ft{margin-top:10px;font-size:.9375rem;color:var(--texto-2)}
+.todas{margin-top:8px}
+
+.perg{display:grid;gap:26px}
+.perg h3{font-size:1.1875rem;line-height:1.3}
+.perg p{margin-top:6px}
+.quem{background:#fff;border-top:1px solid var(--fio)}
+.quem ul{list-style:none;padding:0;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 26px;font-weight:700}
+.mail{display:inline-flex;align-items:center;gap:9px;font-weight:700;text-decoration:none;vertical-align:middle}
+.mail svg{width:42px;height:42px;padding:10px;border-radius:4px;background:var(--garra);flex:none}
+.mail span{text-decoration:underline;text-decoration-color:var(--garra);text-decoration-thickness:2px;text-underline-offset:4px}
+.mail:hover svg{background:#F6C637}
+.quem .ct{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:22px}
+footer{background:var(--grafite);color:var(--claro-2);font-size:.9375rem;padding-block:34px}
+footer p+p{margin-top:8px}
+
+@media(max-width:820px){
+  .abre,.dupla,.roda .dupla:not(.cab),.q,.dores,.duas,.nots>li{grid-template-columns:minmax(0,1fr)}
+  .abre{gap:0}
+  h1{font-size:clamp(2.75rem,14.5vw,5.25rem)}
+  .abre>div{padding-bottom:20px}
+  .aguia{max-width:440px;margin:0 auto}
+  .linha{grid-template-columns:minmax(0,1fr);gap:22px}
+}
+@media(max-width:600px){
+  main p,.abre p,footer p{text-align:left}
+  .cab,.fecho{gap:10px}
+  .mandala .nome{display:none}
+  .mandala .num{font-size:40px;transform:translateY(17px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://eaglelegalops.com.br/#site","url":"https://eaglelegalops.com.br/","name":"Eagle Legal Ops","description":"O que é Legal Ops, a mandala do CLOC (Core 12), como a ideia chegou ao Brasil e por onde começar no escritório pequeno, a partir da dor.","inLanguage":"pt-BR","creator":{"@id":"https://orcid.org/0009-0004-8222-5306"},"publisher":{"@id":"https://orcid.org/0009-0004-8222-5306"}},{"@type":"WebPage","@id":"https://eaglelegalops.com.br/#pagina","url":"https://eaglelegalops.com.br/","name":"Legal Ops: o que é, mandala do CLOC e AB2L | Eagle Legal Ops","description":"O que é Legal Ops, a mandala do CLOC (Core 12), como a ideia chegou ao Brasil e por onde começar no escritório pequeno, a partir da dor.","inLanguage":"pt-BR","isPartOf":{"@id":"https://eaglelegalops.com.br/#site"},"author":{"@id":"https://orcid.org/0009-0004-8222-5306"},"datePublished":"2026-12-30","dateModified":"2026-12-30","primaryImageOfPage":{"@type":"ImageObject","url":"https://eaglelegalops.com.br/eagle-legal-ops.png","width":1200,"height":630},"about":{"@id":"https://eaglelegalops.com.br/#legal-ops"},"mentions":[{"@type":"Organization","name":"Corporate Legal Operations Consortium","alternateName":"CLOC","url":"https://cloc.org/"},{"@type":"Organization","name":"Associação Brasileira de Lawtechs e Legaltechs","alternateName":"AB2L","url":"https://ab2l.org.br/"},{"@type":"Book","@id":"https://doi.org/10.5281/zenodo.25588139","name":"Sessões assíncronas no eproc: mini manual prático","author":{"@id":"https://orcid.org/0009-0004-8222-5306"}},{"@type":"ScholarlyArticle","@id":"https://doi.org/10.5281/zenodo.25609282","name":"Do PDF ao Markdown: um conversor e anonimizador local para a advocacia","author":{"@id":"https://orcid.org/0009-0004-8222-5306"}},{"@type":"ScholarlyArticle","@id":"https://doi.org/10.5281/zenodo.25614544","name":"Do prontuário ao Markdown: um conversor e anonimizador local para a saúde","author":{"@id":"https://orcid.org/0009-0004-8222-5306"}},{"@type":"ScholarlyArticle","@id":"https://doi.org/10.5281/zenodo.24044691","name":"Os Painéis de Marselha e o Legal Design","author":{"@id":"https://orcid.org/0009-0004-8222-5306"}},{"@type":"ScholarlyArticle","@id":"https://doi.org/10.5281/zenodo.25606935","name":"A Inteligência Artificial como Espelho do Direito: Kelsen, Dworkin e Alexy sob Pressão Algorítmica","author":{"@id":"https://orcid.org/0009-0004-8222-5306"}},{"@type":"ScholarlyArticle","@id":"https://doi.org/10.5281/zenodo.25606747","name":"E-persons: um debate necessário","author":{"@id":"https://orcid.org/0009-0004-8222-5306"}},{"@type":"SoftwareApplication","@id":"https://doi.org/10.5281/zenodo.25608351","name":"Anonimizador Local com IA","author":{"@id":"https://orcid.org/0009-0004-8222-5306"}},{"@type":"SoftwareApplication","@id":"https://doi.org/10.5281/zenodo.25614400","name":"Anonimizador Saúde","author":{"@id":"https://orcid.org/0009-0004-8222-5306"}}]},{"@type":"DefinedTerm","@id":"https://eaglelegalops.com.br/#legal-ops","name":"Legal Ops","alternateName":["Legal Operations","Operações jurídicas"],"description":"Legal Ops, ou Legal Operations, é a gestão do trabalho jurídico. Junta pessoas, processos, dados, tecnologia e custos para que o advogado gaste menos tempo com burocracia e mais tempo com o Direito."},{"@type":"FAQPage","@id":"https://eaglelegalops.com.br/#perguntas","isPartOf":{"@id":"https://eaglelegalops.com.br/#pagina"},"mainEntity":[{"@type":"Question","name":"Legal Ops é só para departamento jurídico ou escritório grande?","acceptedAnswer":{"@type":"Answer","text":"Não. A ideia nasceu nos jurídicos de grandes empresas, mas serve para qualquer tamanho. Um escritório de uma pessoa já ganha quando organiza os modelos, os prazos e os arquivos."}},{"@type":"Question","name":"Preciso comprar programas caros ou toda novidade de IA que aparece?","acceptedAnswer":{"@type":"Answer","text":"Não. Primeiro é preciso mapear a dor: onde o trabalho trava, o que se repete e o que mais toma tempo. Só depois se escolhe a ferramenta. Muitas vezes o que já existe no computador resolve, e a novidade da semana pode esperar."}},{"@type":"Question","name":"Legal Ops é o mesmo que controladoria jurídica?","acceptedAnswer":{"@type":"Answer","text":"Não. A controladoria cuida mais do controle, como despesas e prazos. O Legal Ops vai além e olha o trabalho inteiro. Em alguns lugares a controladoria fica dentro do Legal Ops, em outros as duas andam lado a lado, como mostrou uma pesquisa da FGV."}},{"@type":"Question","name":"Legal Ops e lawtech são a mesma coisa?","acceptedAnswer":{"@type":"Answer","text":"Não. Lawtech, ou legaltech, é a empresa que cria tecnologia para o Direito. Legal Ops é a gestão que decide se, onde e como usar essa tecnologia."}}]},{"@type":"Person","@id":"https://orcid.org/0009-0004-8222-5306","name":"Daniel Fleischer Jardim","url":"https://jardimadv-maker.github.io/","jobTitle":"Advogado","sameAs":["https://orcid.org/0009-0004-8222-5306","https://github.com/jardimadv-maker","https://www.linkedin.com/in/daniel-fleischer-jardim-426604314/"]}]}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <div class="w">
+    <div class="barra">
+      <a class="marca" href="#">Eagle Legal Ops</a>
+      <nav aria-label="Seções">
+        <ul>
+          <li><a href="#o-que-e">O que é</a></li>
+          <li><a href="#mandala">Mandala</a></li>
+          <li><a href="#no-brasil">No Brasil</a></li>
+          <li><a href="#escritorio-pequeno">Por onde começar</a></li>
+          <li><a href="#textos">Textos</a></li>
+          <li><a href="#noticias">Notícias</a></li>
+          <li><a href="#quem">Quem faz</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="abre">
+      <div>
+        <h1>Legal Operations? <b>Ops!</b></h1>
+        <p>Conta-se que, nos Estados Unidos, quando as empresas começaram a perguntar aos escritórios de advocacia sobre legal operations, a resposta mais comum foi essa mesma: ops.</p>
+        <p>Legal Ops é só a abreviação de Legal Operations. Aqui você entende o que é, de onde veio e por onde começar. Quando perguntarem, a sua resposta já vai ser outra.</p>
+        <div class="idas">
+          <a class="bt" href="#o-que-e">Entender o que é</a>
+          <a href="#textos">Ir para os textos e programas</a>
+        </div>
+      </div>
+      <img class="aguia" src="aguia-robo-eagle-legal-ops.webp" width="1232" height="1120" fetchpriority="high" alt="Águia robô de perfil, com penas de metal, bico dourado e olho vermelho aceso, símbolo do Eagle Legal Ops">
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section id="o-que-e">
+    <div class="w dupla">
+      <h2>O que é Legal Ops</h2>
+      <div>
+        <p class="def">Legal Ops, ou Legal Operations, é a gestão do trabalho jurídico. Junta pessoas, processos, dados, tecnologia e custos para que o advogado gaste menos tempo com burocracia e mais tempo com o Direito.</p>
+        <p class="autor">Por <a href="#quem">Daniel Fleischer Jardim</a>, advogado. Atualizado em <time datetime="2026-12-30">30 de dezembro de 2026</time>.</p>
+        <p>A tese continua com o advogado. O Legal Ops cuida do que vem em volta: por onde o documento passa, quem faz o quê, qual ferramenta usar, o que está demorando e se a outra pessoa entendeu o que leu.</p>
+        <p>A águia está aqui pela vista. De cima, dá para enxergar o caminho inteiro. E em inglês, <i lang="en">legal eagle</i> é a gíria para advogado dos bons. Esta só ganhou umas peças a mais.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mandala" class="roda">
+    <div class="w">
+      <div class="dupla cab">
+        <h2>A mandala do CLOC e as 12 frentes do Legal Ops</h2>
+        <p class="intro">O CLOC, Corporate Legal Operations Consortium, é a comunidade internacional da área. Ele divide o Legal Ops em doze frentes, o CLOC Core 12, e o desenho em roda ficou conhecido por aqui como mandala. Ninguém começa pelas doze: escolha a que mais dói.</p>
+      </div>
+      <div class="dupla">
+        <svg class="mandala" viewBox="-300 -300 600 600" role="img" aria-label="Mandala do CLOC: roda colorida com as doze frentes do Legal Ops, numeradas de 1 a 12"><g><path d="M0.0 -176.0L0.0 -296.0A296 296 0 0 1 148.0 -256.3L88.0 -152.4A176 176 0 0 0 0.0 -176.0Z" fill="#C2410C"/><path d="M0.0 -102.0L0.0 -176.0A176 176 0 0 1 88.0 -152.4L51.0 -88.3A102 102 0 0 0 0.0 -102.0Z" fill="#FF7A4D"/><path class="ic" transform="translate(36.2 -135.2) scale(1.45) translate(-12 -12)" d="M3 21h18M6 21v-7M12 21V5M18 21V10"/><text class="num" x="61.1" y="-244.0">1</text><text class="nome" x="61.1" y="-225.0">Inteligência</text><text class="nome" x="61.1" y="-208.0">de negócios</text></g><g><path d="M88.0 -152.4L148.0 -256.3A296 296 0 0 1 256.3 -148.0L152.4 -88.0A176 176 0 0 0 88.0 -152.4Z" fill="#A85206"/><path d="M51.0 -88.3L88.0 -152.4A176 176 0 0 1 152.4 -88.0L88.3 -51.0A102 102 0 0 0 51.0 -88.3Z" fill="#FFA02E"/><path class="ic" transform="translate(99.0 -99.0) scale(1.45) translate(-12 -12)" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M15 9.2c-.4-1.2-1.5-1.8-3-1.8-1.7 0-3 .8-3 2.2 0 3.2 6 1.6 6 4.8 0 1.4-1.3 2.2-3 2.2-1.6 0-2.7-.6-3.1-1.9M12 5.6v12.8"/><text class="num" x="166.9" y="-182.9">2</text><text class="nome" x="166.9" y="-163.9">Gestão</text><text class="nome" x="166.9" y="-146.9">financeira</text></g><g><path d="M152.4 -88.0L256.3 -148.0A296 296 0 0 1 296.0 -0.0L176.0 -0.0A176 176 0 0 0 152.4 -88.0Z" fill="#866700"/><path d="M88.3 -51.0L152.4 -88.0A176 176 0 0 1 176.0 -0.0L102.0 -0.0A102 102 0 0 0 88.3 -51.0Z" fill="#FFCB1F"/><path class="ic" transform="translate(135.2 -36.2) scale(1.45) translate(-12 -12)" d="M8 4.5a3 3 0 1 0 0 6a3 3 0 1 0 0-6M16.5 6a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5M2.5 19c0-3.5 2.3-5.5 5.5-5.5s5.5 2 5.5 5.5M16 14c3.2 0 5.5 1.7 5.5 5"/><text class="num" x="228.0" y="-77.1">3</text><text class="nome" x="228.0" y="-58.1">Escritórios e</text><text class="nome" x="228.0" y="-41.1">fornecedores</text></g><g><path d="M176.0 -0.0L296.0 -0.0A296 296 0 0 1 256.3 148.0L152.4 88.0A176 176 0 0 0 176.0 -0.0Z" fill="#4B7510"/><path d="M102.0 -0.0L176.0 -0.0A176 176 0 0 1 152.4 88.0L88.3 51.0A102 102 0 0 0 102.0 -0.0Z" fill="#A9DB35"/><path class="ic" transform="translate(135.2 36.2) scale(1.45) translate(-12 -12)" d="M12 2.5l8 3v6c0 5-3.3 8.3-8 10c-4.7-1.7-8-5-8-10v-6zM8.5 12l2.5 2.5 4.5-5"/><text class="num" x="228.0" y="45.1">4</text><text class="nome" x="228.0" y="64.1">Governança da</text><text class="nome" x="228.0" y="81.1">informação</text></g><g><path d="M152.4 88.0L256.3 148.0A296 296 0 0 1 148.0 256.3L88.0 152.4A176 176 0 0 0 152.4 88.0Z" fill="#157A3C"/><path d="M88.3 51.0L152.4 88.0A176 176 0 0 1 88.0 152.4L51.0 88.3A102 102 0 0 0 88.3 51.0Z" fill="#46CC6B"/><path class="ic" transform="translate(99.0 99.0) scale(1.45) translate(-12 -12)" d="M12 6.5c-2-1.7-5-2.3-9-2v14c4-.3 7 .3 9 2c2-1.7 5-2.3 9-2v-14c-4-.3-7 .3-9 2zM12 6.5v14"/><text class="num" x="166.9" y="150.9">5</text><text class="nome" x="166.9" y="169.9">Gestão do</text><text class="nome" x="166.9" y="186.9">conhecimento</text></g><g><path d="M88.0 152.4L148.0 256.3A296 296 0 0 1 0.0 296.0L0.0 176.0A176 176 0 0 0 88.0 152.4Z" fill="#0F766E"/><path d="M51.0 88.3L88.0 152.4A176 176 0 0 1 0.0 176.0L0.0 102.0A102 102 0 0 0 51.0 88.3Z" fill="#27D0B7"/><path class="ic" transform="translate(36.2 135.2) scale(1.45) translate(-12 -12)" d="M12 20.5C5 15.5 2.5 12 2.5 8.5a4.8 4.8 0 0 1 9.5-1a4.8 4.8 0 0 1 9.5 1c0 3.5-2.5 7-9.5 12zM5 12h4l1.5-3 2.5 5 1.5-2H19"/><text class="num" x="61.1" y="212.0">6</text><text class="nome" x="61.1" y="231.0">Organização</text><text class="nome" x="61.1" y="248.0">e saúde</text></g><g><path d="M0.0 176.0L0.0 296.0A296 296 0 0 1 -148.0 256.3L-88.0 152.4A176 176 0 0 0 0.0 176.0Z" fill="#0C708C"/><path d="M0.0 102.0L0.0 176.0A176 176 0 0 1 -88.0 152.4L-51.0 88.3A102 102 0 0 0 0.0 102.0Z" fill="#35C9EE"/><path class="ic" transform="translate(-36.2 135.2) scale(1.45) translate(-12 -12)" d="M12 8.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/><text class="num" x="-61.1" y="212.0">7</text><text class="nome" x="-61.1" y="231.0">Operações</text><text class="nome" x="-61.1" y="248.0">da prática</text></g><g><path d="M-88.0 152.4L-148.0 256.3A296 296 0 0 1 -256.3 148.0L-152.4 88.0A176 176 0 0 0 -88.0 152.4Z" fill="#1A67B0"/><path d="M-51.0 88.3L-88.0 152.4A176 176 0 0 1 -152.4 88.0L-88.3 51.0A102 102 0 0 0 -51.0 88.3Z" fill="#56ACFF"/><path class="ic" transform="translate(-99.0 99.0) scale(1.45) translate(-12 -12)" d="M9.5 6H21M9.5 12H21M9.5 18H21M2.5 6l1.5 1.5L6.8 4.5M2.5 12l1.5 1.5 2.8-3M2.5 18l1.5 1.5 2.8-3"/><text class="num" x="-166.9" y="150.9">8</text><text class="nome" x="-166.9" y="169.9">Projetos e</text><text class="nome" x="-166.9" y="186.9">programas</text></g><g><path d="M-152.4 88.0L-256.3 148.0A296 296 0 0 1 -296.0 0.0L-176.0 0.0A176 176 0 0 0 -152.4 88.0Z" fill="#3B4FC4"/><path d="M-88.3 51.0L-152.4 88.0A176 176 0 0 1 -176.0 0.0L-102.0 0.0A102 102 0 0 0 -88.3 51.0Z" fill="#8592FF"/><path class="ic" transform="translate(-135.2 36.2) scale(1.45) translate(-12 -12)" d="M3 12h6M9 12c4 0 3-7 8-7h3M9 12c4 0 3 7 8 7h3M9 12h11M17.5 2.5L20.5 5l-3 2.5M17.5 9.5l3 2.5-3 2.5M17.5 16.5l3 2.5-3 2.5"/><text class="num" x="-228.0" y="45.1">9</text><text class="nome" x="-228.0" y="64.1">Modelos</text><text class="nome" x="-228.0" y="81.1">de entrega</text></g><g><path d="M-176.0 0.0L-296.0 0.0A296 296 0 0 1 -256.3 -148.0L-152.4 -88.0A176 176 0 0 0 -176.0 0.0Z" fill="#6D3FC0"/><path d="M-102.0 0.0L-176.0 0.0A176 176 0 0 1 -152.4 -88.0L-88.3 -51.0A102 102 0 0 0 -102.0 0.0Z" fill="#B287FF"/><path class="ic" transform="translate(-135.2 -36.2) scale(1.45) translate(-12 -12)" d="M12 2.5a9.5 9.5 0 1 0 0 19a9.5 9.5 0 1 0 0-19M16.5 7.5l-3 6-6 3 3-6z"/><text class="num" x="-228.0" y="-77.1">10</text><text class="nome" x="-228.0" y="-58.1">Planejamento</text><text class="nome" x="-228.0" y="-41.1">estratégico</text></g><g><path d="M-152.4 -88.0L-256.3 -148.0A296 296 0 0 1 -148.0 -256.3L-88.0 -152.4A176 176 0 0 0 -152.4 -88.0Z" fill="#9A1C8C"/><path d="M-88.3 -51.0L-152.4 -88.0A176 176 0 0 1 -88.0 -152.4L-51.0 -88.3A102 102 0 0 0 -88.3 -51.0Z" fill="#EE74DF"/><path class="ic" transform="translate(-99.0 -99.0) scale(1.45) translate(-12 -12)" d="M6.5 6.5h11v11h-11zM10 10h4v4h-4zM9 3v3.5M15 3v3.5M9 17.5V21M15 17.5V21M3 9h3.5M3 15h3.5M17.5 9H21M17.5 15H21"/><text class="num" x="-166.9" y="-174.4">11</text><text class="nome" x="-166.9" y="-155.4">Tecnologia</text></g><g><path d="M-88.0 -152.4L-148.0 -256.3A296 296 0 0 1 -0.0 -296.0L-0.0 -176.0A176 176 0 0 0 -88.0 -152.4Z" fill="#BE123C"/><path d="M-51.0 -88.3L-88.0 -152.4A176 176 0 0 1 -0.0 -176.0L-0.0 -102.0A102 102 0 0 0 -51.0 -88.3Z" fill="#FF6F93"/><path class="ic" transform="translate(-36.2 -135.2) scale(1.45) translate(-12 -12)" d="M12 5L1.5 10 12 15l10.5-5zM6 12.5V17c1.5 1.5 3.5 2.2 6 2.2s4.5-.7 6-2.2v-4.5M22.5 10v6"/><text class="num" x="-61.1" y="-244.0">12</text><text class="nome" x="-61.1" y="-225.0">Treinamento e</text><text class="nome" x="-61.1" y="-208.0">desenvolvimento</text></g><circle r="92" fill="#20262B"/><text class="hub" y="-4">Legal</text><text class="hub" y="34">Ops</text></svg>
+        <ol class="frentes"><li style="--c:#C2410C"><b>Inteligência de negócios</b> Usar os números do próprio trabalho para decidir.</li><li style="--c:#A85206"><b>Gestão financeira</b> Saber quanto cada coisa custa e prever o gasto.</li><li style="--c:#866700"><b>Escritórios e fornecedores</b> Escolher bem quem é contratado e acompanhar a entrega.</li><li style="--c:#4B7510"><b>Governança da informação</b> Proteger os dados e saber onde está cada documento. <a href=#textos>Ver os textos</a></li><li style="--c:#157A3C"><b>Gestão do conhecimento</b> Guardar o que a equipe já aprendeu, para ninguém começar do zero. <a href=#textos>Ver os textos</a></li><li style="--c:#0F766E"><b>Organização e saúde da equipe</b> Papéis claros e gente em condição de trabalhar.</li><li style="--c:#0C708C"><b>Operações da prática</b> Cuidar da rotina para o advogado ficar com a parte jurídica.</li><li style="--c:#1A67B0"><b>Projetos e programas</b> Cada iniciativa com começo, prazo e responsável.</li><li style="--c:#3B4FC4"><b>Modelos de entrega</b> Definir quem faz cada serviço: a equipe, um parceiro ou a máquina.</li><li style="--c:#6D3FC0"><b>Planejamento estratégico</b> Ligar o trabalho do jurídico às metas da casa.</li><li style="--c:#9A1C8C"><b>Tecnologia</b> Escolher a ferramenta que resolve, e usar de verdade. <a href=#textos>Ver os textos</a></li><li style="--c:#BE123C"><b>Treinamento e desenvolvimento</b> Ensinar a equipe a trabalhar do jeito novo. <a href=#textos>Ver os textos</a></li></ol>
+      </div>
+      <p class="nota">Desenho, cores e explicações nossas, com os nomes em tradução livre, a partir da <a href="https://www.legal.io/blog/5170274/What-is-Legal-Operations">lista das doze áreas do CLOC</a>.</p>
+    </div>
+  </section>
+
+  <section id="no-brasil">
+    <div class="w">
+      <h2>Como o Legal Ops chegou ao Brasil</h2>
+      <ol class="linha">
+        <li><b>Anos 1990</b>Nos Estados Unidos, empresas com jurídicos grandes, como General Electric e Bank of America, passam a ter especialistas só para a operação.<br><a href="https://www.legal.io/blog/5170274/What-is-Legal-Operations">Fonte: Legal.io</a></li>
+        <li><b>2016</b>Nasce o CLOC, que reúne os profissionais da área e organiza as doze frentes.<br><a href="https://www.fenalaw.com.br/fenalawlab/praticas-para-implementar-legal-ops-em-sua-empresa/">Fonte: Fenalaw</a></li>
+        <li class="br"><b>2017</b>No Brasil, 20 empresas de tecnologia jurídica criam a AB2L.<br><a href="https://www.jornaldocomercio.com/cadernos/jornal-da-lei/2025/06/1207371-brasil-e-o-vale-do-silicio-do-direito-diz-diretor-da-ab2l.html">Fonte: Jornal do Comércio</a></li>
+        <li class="br"><b>2021</b>Os profissionais brasileiros de Legal Ops ganham uma comunidade própria.<br><a href="https://www.fenalaw.com.br/fenalawlab/praticas-para-implementar-legal-ops-em-sua-empresa/">Fonte: Fenalaw</a></li>
+        <li class="br"><b>2024</b>Essa comunidade, a CLOB, entra para a família do CLOC e vira CLOC Brasil.<br><a href="https://legaloperations.com.br/cloc-brasil-announcement">Fonte: CLOC Brasil</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="ab2l" class="ab">
+    <div class="w dupla">
+      <h2>O ecossistema da AB2L</h2>
+      <div>
+        <p>A <a href="https://ab2l.org.br/">AB2L</a> é a Associação Brasileira de Lawtechs e Legaltechs. Junta quem cria tecnologia para o Direito com quem usa: startups, escritórios, departamentos jurídicos e profissionais autônomos.</p>
+        <p>O radar que ela publica é um bom mapa do mercado. Na <a href="https://ab2l.org.br/wp-content/uploads/2026/11/radar-associados-lawtechs-e-legaltechs-2026-novembro.pdf">versão de novembro de 2026</a>, Legal Operations tem categoria própria, ao lado de Legal Design e Visual Law, jurimetria, automação de documentos e resolução de conflitos online.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="para-quem" class="faixa">
+    <div class="w">
+      <h2>Legal Ops é para mim?</h2>
+      <div class="duas">
+        <div class="p"><h3>Legal Ops é só para departamento jurídico ou escritório grande?</h3>
+          <p>Não. A ideia nasceu nos jurídicos de grandes empresas, mas serve para qualquer tamanho. Um escritório de uma pessoa já ganha quando organiza os modelos, os prazos e os arquivos.</p></div>
+        <div class="p"><h3>Preciso comprar programas caros ou toda novidade de IA que aparece?</h3>
+          <p>Não. Primeiro é preciso mapear a dor: onde o trabalho trava, o que se repete e o que mais toma tempo. Só depois se escolhe a ferramenta. Muitas vezes o que já existe no computador resolve, e a novidade da semana pode esperar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="escritorio-pequeno" class="pq">
+    <div class="w">
+      <div class="dupla cab">
+        <h2>No escritório pequeno, comece pela dor</h2>
+        <p class="intro">Quase tudo que se escreve sobre Legal Ops fala de grandes empresas. Só que cerca de 90% dos advogados brasileiros trabalham sozinhos ou em escritório pequeno, <a href="https://www.migalhas.com.br/depeso/383918/escritorios-de-pequeno-porte-podem-se-beneficiar-das-legaltechs">segundo artigo no Migalhas</a>. Veja se alguma destas cenas é conhecida.</p>
+      </div>
+      <div class="dores">
+        <article>
+          <h3>“Cadê aquele modelo que a gente usou no outro caso?”</h3>
+          <p>Junte os modelos bons em uma pasta só, com nome que diga para que servem, e escolha quem cuida dela.</p>
+          <p class="fr"><span style="--c:#157A3C">5</span>Gestão do conhecimento</p>
+        </article>
+        <article>
+          <h3>“Como deixar o atendimento ao cliente mais claro?”</h3>
+          <p>Defina um padrão de atendimento: por qual canal, com quem o cliente fala e como ele recebe as informações. Um texto curto, sem juridiquês, ajuda os dois lados.</p>
+          <p class="fr"><span style="--c:#0C708C">7</span>Operações da prática</p>
+        </article>
+        <article>
+          <h3>“Esse PDF é de quem?”</h3>
+          <p>Crie uma regra simples de nome e de pasta e use a mesma para todo cliente. O documento certo aparece em segundos.</p>
+          <p class="fr"><span style="--c:#4B7510">4</span>Governança da informação</p>
+        </article>
+        <article>
+          <h3>“Só fulano sabe fazer isso no sistema.”</h3>
+          <p>Escreva o passo a passo uma vez, com as telas. É a ideia do <a href="https://jardimadv-maker.github.io/sessoes-assincronas-no-eproc/">manual do eproc</a>, que nasceu assim.</p>
+          <p class="fr"><span style="--c:#BE123C">12</span>Treinamento e desenvolvimento</p>
+        </article>
+      </div>
+      <div class="dupla fecho"><h3>Como mapear a sua dor</h3><p class="fim">Anote durante uma semana onde o trabalho trava. O que aparecer mais vezes vem primeiro. Resolva uma dor, veja se funcionou e só então passe para a próxima. O número embaixo de cada cena é a frente dela na <a href="#mandala">mandala</a>.</p></div>
+    </div>
+  </section>
+
+  <section id="textos" class="escuro">
+    <div class="w">
+      <div class="dupla cab">
+        <h2>Textos e programas para começar</h2>
+        <p class="intro">Tudo de leitura livre, separado pela dúvida que resolve.</p>
+      </div>
+
+      <article class="q">
+        <h3>Como preparo um documento para a inteligência artificial?</h3>
+        <ul>
+          <li><a href="https://doi.org/10.5281/zenodo.25608351">Anonimizador Local com IA</a><p>Programa gratuito para a advocacia. Converte PDF e Word em Markdown e troca os dados pessoais por rótulos, no seu computador e sem internet. Pode falhar: confira sempre o resultado.</p></li>
+          <li><a href="https://jardimadv-maker.github.io/do-pdf-ao-markdown/">Do PDF ao Markdown</a><p>O texto que explica o programa e por que a máquina lê melhor em Markdown.</p></li>
+          <li><a href="https://doi.org/10.5281/zenodo.25614400">Anonimizador Saúde</a><p>O mesmo para prontuários. Versão de teste, conferida só com documentos fictícios.</p></li>
+          <li><a href="https://jardimadv-maker.github.io/do-prontuario-ao-markdown/">Do prontuário ao Markdown</a><p>O texto que apresenta a versão da saúde, com uma ficha inventada.</p></li>
+        </ul>
+      </article>
+
+      <article class="q">
+        <h3>Onde eu vejo a sessão assíncrona no eproc?</h3>
+        <ul>
+          <li><a href="https://jardimadv-maker.github.io/sessoes-assincronas-no-eproc/">Sessões assíncronas no eproc: mini manual prático</a><p>Da pauta ao resultado, tela por tela, com foco no TJRS.</p></li>
+          <li><a href="https://www.jusbrasil.com.br/artigos/sessao-assincrona-no-eproc-o-que-e-e-onde-ver-o-que-esta-acontecendo/8015777234">Sessão assíncrona no eproc: o que é e onde ver o que está acontecendo</a><p>A versão curta, no Jusbrasil.</p></li>
+        </ul>
+      </article>
+
+      <article class="q">
+        <h3>Quem vai ler consegue entender?</h3>
+        <ul>
+          <li><a href="https://jardimadv-maker.github.io/paineis-de-marselha/">Os Painéis de Marselha e o Legal Design</a><p>Do século VI até hoje, a mesma pergunta: como o Direito fala com quem não é da área.</p></li>
+          <li><a href="https://www.jusbrasil.com.br/artigos/ninguem-pode-alegar-que-nao-conhece-a-lei-mas-alguem-explicou/8015777755">Ninguém pode alegar que não conhece a lei. Mas alguém explicou?</a><p>A mesma ideia em um artigo curto, no Jusbrasil.</p></li>
+        </ul>
+      </article>
+
+      <article class="q">
+        <h3>Até onde a máquina pode ir?</h3>
+        <ul>
+          <li><a href="https://jardimadv-maker.github.io/ia-espelho-do-direito/">A Inteligência Artificial como Espelho do Direito</a><p>Que teoria do direito uma inteligência artificial pratica quando argumenta, e onde está o limite dela.</p></li>
+          <li><a href="https://jardimadv-maker.github.io/e-persons/">E-persons: um debate necessário</a><p>Os argumentos de cada lado sobre dar personalidade jurídica às máquinas.</p></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="noticias" class="news">
+    <div class="w">
+      <div class="dupla cab">
+        <h2>Notícias de Legal Ops e IA</h2>
+        <p class="intro">O que mudou nas regras, nas ferramentas e no mercado, em resumo nosso e com o link da fonte.</p>
+      </div>
+      <ul class="nots"><li><p class="qd"><b>Lei</b><time datetime="2026-12-21">21 de dezembro de 2026</time></p><div><h3>Câmara deixa a lei da inteligência artificial para fevereiro de 2027</h3><p>O Projeto de Lei 2338/23, que cria regras gerais para o uso de IA no país, ia a voto em dezembro. O presidente da Câmara anunciou o adiamento, e a previsão é que o texto entre na pauta na primeira semana de fevereiro.</p><p class="pr"><b>Na prática:</b> Enquanto a lei não vem, continuam valendo a LGPD e as orientações da OAB.</p><p class="ft">Fonte: <a href="https://www.brasildefato.com.br/2026/12/21/sob-pressao-de-setores-empresariais-camara-adia-votacao-de-marco-regulatorio-da-inteligencia-artificial-para-2027/">Brasil de Fato</a></p></div></li><li><p class="qd"><b>Legal Ops</b><time datetime="2026-12-09">9 de dezembro de 2026</time></p><div><h3>77% dos advogados já usam IA, mas só 11% dos escritórios têm regras para isso</h3><p>Os números são da pesquisa Impacto da IA Generativa no Direito, citada no balanço do ano da Fenalaw. Outro estudo do mesmo balanço aponta os processos manuais e a falta de padrão como o maior entrave para o jurídico se modernizar.</p><p class="pr"><b>Na prática:</b> Combine as regras da casa antes de escolher a ferramenta: o que pode ir para a IA, o que não pode e quem confere.</p><p class="ft">Fonte: <a href="https://www.fenalaw.com.br/fenalawlab/o-que-vale-levar-deste-ano-para-a-rotina-do-juridico-em-2027/">Fenalaw</a></p></div></li><li><p class="qd"><b>OAB</b><time datetime="2026-11-20">20 de novembro de 2026</time></p><div><h3>OAB define critérios para acordos com empresas de IA jurídica</h3><p>A Resolução 16/2026 trata dos termos de ajustamento de conduta com empresas que vendem inteligência artificial para atividades jurídicas. Entre os pontos estão a supervisão humana, o sigilo profissional e a proteção dos dados pessoais.</p><p class="pr"><b>Na prática:</b> Acordo assinado não é selo de qualidade. A própria OAB avisa que ele não aprova nem certifica nenhum produto.</p><p class="ft">Fonte: <a href="https://www.oab.org.br/noticia/64819/oab-estabelece-regras-para-proteger-a-advocacia-no-uso-de-inteligencia-artificial">OAB Nacional</a></p></div></li></ul>
+      <p class="todas"><a class="bt" href="noticias/">Ver todas as notícias</a></p>
+    </div>
+  </section>
+
+  <section id="perguntas">
+    <div class="w dupla">
+      <h2>Dúvidas comuns sobre Legal Ops</h2>
+      <div class="perg">
+        <div class="p"><h3>Legal Ops é o mesmo que controladoria jurídica?</h3>
+          <p>Não. A controladoria cuida mais do controle, como despesas e prazos. O Legal Ops vai além e olha o trabalho inteiro. Em alguns lugares a controladoria fica dentro do Legal Ops, em outros as duas andam lado a lado, como mostrou uma <a href="https://analise.com/noticias/legal-operations-pesquisa-inedita-da-fgv-analisa-area-no-brasil">pesquisa da FGV</a>.</p></div>
+        <div class="p"><h3>Legal Ops e lawtech são a mesma coisa?</h3>
+          <p>Não. Lawtech, ou legaltech, é a empresa que cria tecnologia para o Direito. Legal Ops é a gestão que decide se, onde e como usar essa tecnologia.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quem" class="quem">
+    <div class="w dupla">
+      <h2>Quem faz</h2>
+      <div>
+        <p>Daniel Fleischer Jardim é advogado em Porto Alegre, inscrito na OAB/RS sob o número 55.402 desde 2002. Cursa pós-graduação em Legal Operations, Inteligência Artificial e Alta Performance Jurídica na PUCPR.</p>
+        <p>Escreve a partir da prática. O manual do eproc, por exemplo, nasceu de dúvidas simples do dia a dia.</p>
+        <ul>
+          <li><a href="https://jardimadv-maker.github.io/">Página do autor</a></li>
+          <li><a href="https://orcid.org/0009-0004-8222-5306">ORCID</a></li>
+          <li><a href="https://www.linkedin.com/in/daniel-fleischer-jardim-426604314/">LinkedIn</a></li>
+          <li><a href="https://github.com/jardimadv-maker">GitHub</a></li>
+        </ul>
+        <p id="contato" class="ct">Dúvida ou correção sobre os textos? <a class="mail" href="mailto:jardimadv@gmail.com" aria-label="Enviar e-mail para jardimadv@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="#20262B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg><span>jardimadv@gmail.com</span></a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w">
+    <p>Site informativo. Não oferece serviços de advocacia e não substitui a orientação de um advogado para o seu caso. CLOC e AB2L são citados como fonte.</p>
+    <p>Sem cookies e sem rastreamento. Atualizado em 30 de dezembro de 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
